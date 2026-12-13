@@ -62,7 +62,7 @@ President (2025.07 – Present) · 1st Cohort Member (2023 – Present)
 
 ### Honors & Awards
 
-- WorldQuant International Quant Championship 2026 — 국가대표 선발전 진출 (Korea Top 7)
+- WorldQuant International Quant Championship 2026 — 국가대표 선발전 진출 (Korea Top 7, Global Top 96)
 - DB보험금융공모전 입선
 
 ### Technical Skills
