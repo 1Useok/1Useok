@@ -48,7 +48,7 @@
 
 **[QUANTIFI](https://quantifisogang.imweb.me/) — 서강대학교 퀀트금융학회 3대 회장**
 
-President (2025.08 – Present) · 1st Cohort Member (2023 – Present)
+President (2025.07 – Present) · 1st Cohort Member (2023 – Present)
 
 - 퀀트 투자 전략 연구 및 프로젝트 중심의 학회 커리큘럼 기획·운영
 - 경제·금융 이론, 통계적 방법론 및 백테스트에 기반한 투자 전략 연구 지도
@@ -62,7 +62,7 @@ President (2025.08 – Present) · 1st Cohort Member (2023 – Present)
 
 ### Honors & Awards
 
-- WorldQuant International Quant Championship 2026 — 국가대표 선발전 진출 (Korea Top 7, Global Top 61)
+- WorldQuant International Quant Championship 2026 — 국가대표 선발전 진출 (Korea Top 7)
 - DB보험금융공모전 입선
 
 ### Technical Skills
