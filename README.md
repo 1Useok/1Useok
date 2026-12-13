@@ -4,7 +4,7 @@
 
 비정형 데이터 및 머신러닝을 활용한 투자 전략 개발, 실증 자산가격 결정, 포트폴리오 최적화에 관심을 두고 있으며, 퀀트 리서치부터 전략의 실제 운용을 위한 트레이딩 시스템 개발까지 다루고 있습니다.
 
-현재 서강대학교 퀀트금융학회 [QUANTIFI](https://quantifisogang.imweb.me/) 회장 및 WorldQuant BRAIN Consultant로 활동하고 있습니다.
+현재 서강대학교 퀀트금융학회 [QUANTIFI](https://quantifisogang.imweb.me/) 총괄회장 및 WorldQuant BRAIN Consultant로 활동하고 있습니다.
 
 ### Research Interests
 
@@ -39,16 +39,16 @@
 | 기간 | 소속 | 역할 |
 |---|---|---|
 | 2026.07 – Present | WorldQuant | BRAIN Consultant · Alpha Research & Development |
-| 2025.01 – 2025.02 | PwC Financial Services | Research Assistant |
+| 2025.01 – 2025.02 | PwC Consulting · Financial Services | Research Assistant |
 | 2024.07 – 2024.12 | CORE16 | Quantitative Research Intern · Asset Allocation & ETF Strategy Development |
 | 2023.08 – 2024.02 | 신한자산운용 글로벌대체투자본부 | 글로벌 재간접 펀드 운용 지원 |
 | 2023.07 | 대신증권 장기전략리서치부 | Research Assistant |
 
 ### Leadership
 
-**[QUANTIFI](https://quantifisogang.imweb.me/) — 서강대학교 퀀트금융학회 3대 회장**
+**[QUANTIFI](https://quantifisogang.imweb.me/) — 서강대학교 퀀트금융학회 3대 회장 · 총괄회장**
 
-President (2025.07 – Present) · 1st Cohort Member (2023 – Present)
+1기 학회원 (2023.09 – Present) · 3대 회장 (2025.07 – 2026.07) · 총괄회장 (2026.08 – Present)
 
 - 퀀트 투자 전략 연구 및 프로젝트 중심의 학회 커리큘럼 기획·운영
 - 경제·금융 이론, 통계적 방법론 및 백테스트에 기반한 투자 전략 연구 지도
