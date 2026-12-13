@@ -75,3 +75,4 @@ President (2025.08 – Present) · 1st Cohort Member (2023 – Present)
 ### Contact
 
 wys0225@sogang.ac.kr
+cca1975@naver.com
